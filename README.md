@@ -1,2 +1,3 @@
 # ICOPA
-Analysis and plots for ICOPA project
+
+Jupyter notebooks to reproduce the analysis and plots of Oetjens et al. (submitted to AGU Advances)
